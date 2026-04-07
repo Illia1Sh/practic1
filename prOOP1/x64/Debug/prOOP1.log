@@ -1,0 +1,4 @@
+﻿  prOOP1.cpp
+D:\projects\prOOP1\prOOP1\prOOP1.cpp(52,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\projects\prOOP1\prOOP1\prOOP1.cpp(53,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  prOOP1.vcxproj -> D:\projects\prOOP1\x64\Debug\prOOP1.exe
